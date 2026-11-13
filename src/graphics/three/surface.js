@@ -603,7 +603,7 @@ export function createSurface(host, model) {
 }
 function createFallback(host, initial, verticalScale) {
   host.dataset.webgl = "fallback";
-  host.querySelector('.world-note').textContent='Схематический вид без вращения. Точные значения — в профиле.';
+  host.querySelector('.world-note').textContent='Схематический вид без вращения. Точные значения - в профиле.';
   host.closest('.scene').querySelector('[data-action=camera]').disabled=true;
   const notice = document.createElement("p");
   notice.className = "fallback-note";

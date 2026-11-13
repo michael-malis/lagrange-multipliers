@@ -8,9 +8,9 @@ test("the entry document defaults to English and is accessible", () => {
 
 test("static SEO and social cards are English without executing JavaScript", () => {
   const html = readFileSync("index.html", "utf8");
-  const title = "The Method of Lagrange Multipliers — Interactive Geometry";
+  const title = "The Interactive Geometry of Lagrange Multipliers";
   const description = "An interactive lesson on Lagrange multipliers: feasible motion, tangency and gradients, stationary candidates, and a counterexample.";
-  expect(html).toContain(`<title>${title}</title>`);
+  expect(html).toContain(`<title>The Method of Lagrange Multipliers</title>`);
   expect(html).toContain(`content="${description}"`);
   expect(html).toContain('property="og:locale" content="en_US"');
   expect(html).toContain(`property="og:title" content="${title}"`);

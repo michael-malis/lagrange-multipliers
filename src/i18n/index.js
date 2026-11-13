@@ -87,7 +87,7 @@ function refresh() {
   const meta = metadata[currentLanguage];
   document.documentElement.lang = currentLanguage;
   rerenderLocalizedMath();
-  document.title = meta.title;
+  document.title = meta.tabTitle;
   document.querySelector('meta[name="description"]')?.setAttribute("content", meta.description);
   for (const button of document.querySelectorAll("[data-language]")) {
     const selected = button.dataset.language === currentLanguage;

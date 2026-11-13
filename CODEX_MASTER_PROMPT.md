@@ -1,4 +1,4 @@
-# CODEX MASTER PROMPT — Lagrange Multipliers
+# CODEX MASTER PROMPT - Lagrange Multipliers
 
 **Execution brief · one autonomous task · six sequential phases**
 
@@ -154,7 +154,7 @@ If WebGL fails, preserve access to formulas, texts, and at least a meaningful st
 
 ## 6. Six phases and phase gates
 
-### Phase 1 — Repository foundation, build, and publication pipeline
+### Phase 1 - Repository foundation, build, and publication pipeline
 
 1. Confirm that `michael-malis/lagrange-multipliers` is the current existing repo.
 2. Place/confirm `docs/SPEC.md` and create concise `AGENTS.md`, `README.md`, `.gitignore`, `docs/RUN_OF_SHOW.md`, `docs/ACCEPTANCE.md`, `docs/PHASES.md`, and `docs/PROGRESS.md`.
@@ -165,19 +165,19 @@ If WebGL fails, preserve access to formulas, texts, and at least a meaningful st
 
 **Gate:** source project, dev server, tests command, production build, and local HTML smoke test function. Deployment configuration exists; remote deployment can remain explicitly pending external approval until Phase 6.
 
-### Phase 2 — Pure mathematical engine and independent analytic tests
+### Phase 2 - Pure mathematical engine and independent analytic tests
 
 Implement named models for the main paraboloid, cylinder example, and optional `y³` counterexample. Provide values, parameterizations, derivatives, gradients, tangent vectors, directional derivative, projections, 3D positions, and analytically known critical points. Keep computation browser-independent and avoid redundant formulas in visual components.
 
 **Gate:** Vitest checks known values for main example at `t=1`, `t=5/3`, `t=2`; all four critical points of the cylinder example; identity `g(r(t))=c`; identity `h'(t)=∇f·r'(t)`; identity `∇g·r'(t)=0`; gradient projection zero at optimum; negative multiplier cases; and zero-gradient handling. Expected values must come from **independent analytic derivations**, not from a second call to the same possibly broken implementation.
 
-### Phase 3 — Scene I: surface and feasible path
+### Phase 3 - Scene I: surface and feasible path
 
 Implement the interactive 3D paraboloid, vertical plane `x+y=3`, highlighted spatial intersection curve, synchronized marker, 1D height profile, and deterministic control of parameter `t`. Add a compact mode showing two vertical coordinate sections with their tangent vectors and `f_x`, `f_y`. 3D camera rotation must not interfere with dragging the mathematical point; move the point primarily through the 2D/profile control.
 
 **Gate:** browser-based interaction verifies that all representations agree, the marker stays feasible, `t=1` and `t=5/3` are visually/mathematically correct, sections update correctly, reset works, and meaningful screenshots are inspected (not just produced).
 
-### Phase 4 — Scene II: the core geometric proof
+### Phase 4 - Scene II: the core geometric proof
 
 Implement top-down 2D level sets, the constraint line, feasible point, tangent `T`, `∇f`, the **tangential projection of `∇f`**, `∇g`, synchronized derivative/profile, and deliberately staged reveal of the mathematical reasoning. The user must see the tangent projection change sign and vanish while `∇f` remains nonzero, then see why both gradients are perpendicular to the same tangent. Only then show `∇f=λ∇g`.
 
@@ -185,7 +185,7 @@ This is the **highest-priority quality gate**. Do not substitute an animation of
 
 **Gate:** test key positions before/at/after `t=5/3`, projection formulas, values, step toggles, reset, alignment between text and geometry, and browser screenshots. Fix visual ambiguities before continuing.
 
-### Phase 5 — Scene III and coherent single-page article
+### Phase 5 - Scene III and coherent single-page article
 
 Create the 3D surface/cylinder intersection, feasible circle, spatial trajectory, synchronized `h(t)`, and four stationary points. In the mandatory 90-second route, contrast local maximum `(-1,0)` (height `0`) with global maximum `(1,0)` (height `2`); hide longer computations in the optional section. Add the `y³` non-extremum counterexample as a compact optional mode, not a fourth main scene.
 
@@ -193,7 +193,7 @@ Compose the complete Russian single-page narrative: problem, surface, short part
 
 **Gate:** all scenes and prose in one page; all mandatory material accessible by scrolling; optional material hidden initially; behavior/state isolation and responsive layout tested in browser at approximately `1440×900`, `1280×800`, and a narrow/mobile-like viewport; no blocking overlap, missing math glyphs, or nonworking controls.
 
-### Phase 6 — Independent audit, offline and production deployment
+### Phase 6 - Independent audit, offline and production deployment
 
 1. Run the full math/unit/browser suite, fix issues, inspect screenshot output for all three scenes and special states.
 2. Build the final `dist/index.html`. Inspect the dist directory: it must contain the single required HTML without extra required assets. Audit any HTTP/resource dependencies, inline scripts/style/fonts and dynamic chunks.

@@ -10,6 +10,6 @@ writeFileSync(
   path,
   readFileSync(path, "utf8").replace(
     "</html>",
-    `<!-- Third-party notices\n${notices.replaceAll("--", "—")}\n-->\n</html>`,
+    `<!-- Third-party notices\n${notices.replaceAll("--", "- -")}\n-->\n</html>`,
   ),
 );

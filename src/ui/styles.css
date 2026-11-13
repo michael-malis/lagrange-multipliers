@@ -240,7 +240,7 @@ strong {
 }
 
 .hero .meta span::before {
-  content: "—";
+  content: "-";
   margin-right: 0.48rem;
   color: var(--accent);
 }

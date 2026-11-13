@@ -48,8 +48,8 @@ try {
   const rawHtml = await page.evaluate(async () => (await fetch(location.href)).text());
   assert.match(rawHtml, /<html lang="en">/);
   assert.match(rawHtml, /<meta property="og:locale" content="en_US"/);
-  assert.match(rawHtml, /<meta property="og:title" content="The Method of Lagrange Multipliers/);
-  assert.match(rawHtml, /<meta name="twitter:title" content="The Method of Lagrange Multipliers/);
+  assert.match(rawHtml, /<meta property="og:title" content="The Interactive Geometry of Lagrange Multipliers/);
+  assert.match(rawHtml, /<meta name="twitter:title" content="The Interactive Geometry of Lagrange Multipliers/);
   await expect(page.locator("html")).toHaveAttribute("lang", "en");
   await page.locator('[data-language="ru"]').first().click();
   assert((await page.locator(".katex").count()) > 0);

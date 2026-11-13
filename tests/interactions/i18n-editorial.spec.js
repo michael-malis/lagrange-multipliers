@@ -60,10 +60,10 @@ test("English is the default and static social metadata matches the rendered pag
   await page.goto(url);
   await expect(page.locator("html")).toHaveAttribute("lang", "en");
   await expect(page.locator("h1")).toContainText("The Method of Lagrange Multipliers");
-  await expect(page).toHaveTitle("The Method of Lagrange Multipliers — Interactive Geometry");
+  await expect(page).toHaveTitle("The Method of Lagrange Multipliers");
   await expect(page.locator('meta[property="og:locale"]')).toHaveAttribute("content", "en_US");
-  await expect(page.locator('meta[property="og:title"]')).toHaveAttribute("content", await page.title());
-  await expect(page.locator('meta[name="twitter:title"]')).toHaveAttribute("content", await page.title());
+  await expect(page.locator('meta[property="og:title"]')).toHaveAttribute("content", "The Interactive Geometry of Lagrange Multipliers");
+  await expect(page.locator('meta[name="twitter:title"]')).toHaveAttribute("content", "The Interactive Geometry of Lagrange Multipliers");
   await expect(page.locator('[data-language="en"]').first()).toHaveAttribute("aria-pressed","true");
   const scene = page.locator("#scene-one");
   await scene.locator("[data-action=optimum]").click();
